@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey! I'm Ayame 👋
 
-<!--
-**ayame-dev/ayame-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Telegram Bots & Automation
 
-Here are some ideas to get you started:
+I build Telegram bots, automation tools and integrations using Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+
+- Python
+- aiogram 3
+- SQLite
+- REST API
+- Git
+- Linux / VPS
+
+### 🚀 What I'm Working On
+
+- Telegram bots for businesses
+- Automation tools
+- API integrations
+- Personal software projects
+
+### 📌 Current Focus
+
+Building practical software solutions and improving my development skills.
+
+---
+
+*Always learning. Always building.*
